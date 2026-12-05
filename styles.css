@@ -124,6 +124,10 @@
    }
 
    /* === Skills Table (resume.html) === */
+   .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+   }
    .skills-table {
       width: 100%;
       border-collapse: collapse;
