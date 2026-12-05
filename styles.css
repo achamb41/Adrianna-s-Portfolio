@@ -123,6 +123,118 @@
       text-decoration: underline;
    }
 
+   /* === Skills Table (resume.html) === */
+   .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+   }
+
+   .skills-table th,
+   .skills-table td {
+      border: 1px solid #C5C7D6;
+      padding: 0.85rem 1rem;
+      text-align: left;
+      vertical-align: top;
+   }
+
+   .skills-table th {
+      background-color: #59394E;
+      color: #F2F2F2;
+   }
+
+   .skills-table tbody tr:nth-child(even) {
+      background-color: #E6E7EF;
+   }
+
+   /* === Project Figures & Card Alignment === */
+   .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+   }
+
+   .card figure {
+      margin-top: 1rem;
+   }
+
+   .card figcaption {
+      font-size: 0.875rem;
+      margin-top: 0.5rem;
+      color: #59394E;
+      font-weight: 600;
+   }
+
+   /* === Contact Form (about.html) === */
+   .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      max-width: 600px;
+   }
+
+   .contact-form label {
+      font-weight: bold;
+      margin-top: 0.25rem;
+   }
+
+   .contact-form input,
+   .contact-form textarea {
+      padding: 0.65rem;
+      border: 1px solid #56588C;
+      border-radius: 6px;
+      font: inherit;
+      color: #0D0E26;
+      background-color: #FFFFFF;
+   }
+
+   .contact-form button {
+      align-self: flex-start;
+      margin-top: 0.5rem;
+      padding: 0.7rem 1.4rem;
+      background-color: #59394E;
+      color: #F2F2F2;
+      border: none;
+      border-radius: 6px;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+   }
+
+   .contact-form button:hover {
+      background-color: #56588C;
+   }
+
+   /* === Sticky Nav & Focus Accessibility === */
+   nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+   }
+
+   nav a[aria-current="page"] {
+      background-color: #59394E;
+   }
+
+   a:focus-visible,
+   button:focus-visible,
+   input:focus-visible,
+   textarea:focus-visible {
+      outline: 3px solid #FFD166;
+      outline-offset: 2px;
+   }
+
+   @media (prefers-reduced-motion: reduce) {
+      * {
+         transition: none !important;
+         animation: none !important;
+      }
+      .card:hover {
+         transform: none;
+      }
+   }
+   
    /*=== Footer ===*/
    footer {
       background-color: #59394E;
